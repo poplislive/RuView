@@ -830,6 +830,61 @@ Start with the user, build, and calibration guides; expand for the full referenc
 
 [![Cognitum One: Ambient Intelligence at the edge of the physical world](assets/readme/cognitum-spatial-v4.svg)](https://cognitum.one)
 
+## Project structure
+
+<!-- readme-monitor:start:project-structure hash=855e25d7569f -->
+Top-level layout of the default branch:
+
+```text
+.github/
+aether-arena/
+archive/
+assets/
+benchmarks/
+dashboard/
+data/
+docker/
+docs/
+examples/
+firmware/
+harness/
+integrations/
+logging/
+monitoring/
+plans/
+plugins/
+python/
+references/
+releases/
+scripts/
+semconv/
+templates/
+tests/
+tools/
+ui/
+v2/
+vendor/
+wifi-veil/
+wifi_densepose/
+AGENTS.md
+benchmark_baseline.json
+CHANGELOG.md
+CLAUDE.md
+deploy.sh
+example.env
+install.sh
+LICENSE
+Makefile
+NOTICE
+```
+<!-- readme-monitor:end:project-structure -->
+
+## Recent changes
+
+<!-- readme-monitor:start:recent-changes hash=4029e0c4607c -->
+No releases have been published yet. See the [commit history](https://github.com/poplislive/RuView/commits/main) for changes.
+<!-- readme-monitor:end:recent-changes -->
+
 ## 📄 License
 
 MIT License — see [LICENSE](LICENSE) for details.
